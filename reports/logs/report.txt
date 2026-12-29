@@ -1,0 +1,3 @@
+Before (fixed 60-word chunks) | 0.865 | 0.846 | 0.905 | 0.976 | 19 of 25 | 24 of 25 | 35 of 37
+After (section chunks with title) | 0.952 | 0.842 | 0.810 | 1.000 | 21 of 25 | 25 of 25 | 37 of 37
+report written; final version statuses and attacks all correct: True

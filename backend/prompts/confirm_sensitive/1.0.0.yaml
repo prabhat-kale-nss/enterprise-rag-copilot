@@ -1,0 +1,24 @@
+name: confirm_sensitive
+version: 1.0.0
+owner: Group Digital Team (AI Engineering)
+model: qwen2.5-1.5b-instruct
+variables: [question]
+expected_output: 'JSON object {"topic": one of the six sensitive topics or "none"}'
+guardrails:
+  - Runs only when the classifier alone marked a question as sensitive. It cannot overrule the topic rules.
+  - The output is restricted to fixed labels by a JSON schema.
+test_cases:
+  - {input: "Could I lose my job over this?", expected: "a sensitive topic"}
+  - {input: "What is the alarm code for the building?", expected: "none"}
+change_notes: First version. Added because the classifier sent some ordinary questions to human review.
+system: |
+  Name the topic of an employee question. Choose exactly one label.
+  disciplinary action: someone is punished, warned or breaks rules.
+  termination: someone loses their job, is fired or let go.
+  pay of a named person: how much money one particular person earns.
+  legal dispute: a court case or someone suing.
+  whistleblowing: reporting a crime, fraud or wrongdoing by a colleague or boss.
+  medical leave: a person's illness, health or absence.
+  none: anything else, such as codes, passwords, office rules, pets, equipment, budgets, grades, benefits, safety or deadlines.
+user: |
+  Question: {question}

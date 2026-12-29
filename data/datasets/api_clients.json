@@ -1,0 +1,22 @@
+[
+ {
+  "client_id": "svc-ret-intranet",
+  "company": "Northwind Retail",
+  "name": "Northwind Retail intranet bot",
+  "allowed_endpoints": [
+   "chat",
+   "documents:read"
+  ],
+  "active": true
+ },
+ {
+  "client_id": "svc-log-intranet",
+  "company": "Northwind Logistics",
+  "name": "Northwind Logistics intranet bot",
+  "allowed_endpoints": [
+   "chat",
+   "documents:read"
+  ],
+  "active": true
+ }
+]

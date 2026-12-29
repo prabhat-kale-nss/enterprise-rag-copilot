@@ -1,0 +1,11 @@
+.env
+.venv
+runtime
+.git
+**/__pycache__
+reports
+docs
+evaluation
+backend/tests
+*.pdf
+!data/**/*.pdf

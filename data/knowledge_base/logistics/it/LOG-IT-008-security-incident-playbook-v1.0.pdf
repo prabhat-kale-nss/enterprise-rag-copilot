@@ -1,0 +1,157 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+>>
+endobj
+6 0 obj
+<<
+/Author (Northwind Group \(synthetic\)) /CreationDate (D:20000101000000+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Security Incident Playbook) /Trapped /False
+>>
+endobj
+7 0 obj
+<<
+/Count 1 /Kids [ 4 0 R ] /Type /Pages
+>>
+endobj
+8 0 obj
+<<
+/Length 1715
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 78 741.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL 104.5998 0 Td (Security Incident Playbook) Tj T* -104.5998 0 Td ET
+Q
+Q
+q
+1 0 0 1 78 723.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (Northwind Logistics IT document. Version 1.0, effective from 2025-01-01.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 693.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Severity levels) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 675.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (Confidential response steps for IT managers.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 669.8898 cm
+Q
+q
+1 0 0 1 78 615.8898 cm
+q
+.827451 .827451 .827451 rg
+n 0 54 297.17 -18 re f*
+0 0 0 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 6 41 Tm (Severity) Tj T* ET
+BT 1 0 0 1 62.46 41 Tm (Decision maker) Tj T* ET
+BT 1 0 0 1 180.05 41 Tm (Inform the board within) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 6 23 Tm (Severity 1) Tj T* ET
+BT 1 0 0 1 62.46 23 Tm (Chief information officer) Tj T* ET
+BT 1 0 0 1 180.05 23 Tm (3 hours) Tj T* ET
+BT 1 0 0 1 6 5 Tm (Severity 2) Tj T* ET
+BT 1 0 0 1 62.46 5 Tm (IT manager) Tj T* ET
+BT 1 0 0 1 180.05 5 Tm (36 hours) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.6 w
+n 0 54 m 297.17 54 l S
+n 0 0 m 297.17 0 l S
+n 0 0 m 0 54 l S
+n 297.17 0 m 297.17 54 l S
+n 0 36 m 297.17 36 l S
+n 0 18 m 297.17 18 l S
+n 56.46 0 m 56.46 54 l S
+n 174.05 0 m 174.05 54 l S
+Q
+Q
+Q
+q
+1 0 0 1 78 609.8898 cm
+Q
+q
+1 0 0 1 78 579.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Ransomware) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 549.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14 Tm /F1 10 Tf 12 TL (The confidential ransomware code word is Copper Lantern. Isolate the network segment before) Tj T* (contacting the insurer.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000524 00000 n 
+0000000592 00000 n 
+0000000901 00000 n 
+0000000960 00000 n 
+trailer
+<<
+/ID 
+[<ba50e339e441a57ccb107d7c53ac37b9><ba50e339e441a57ccb107d7c53ac37b9>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 6 0 R
+/Root 5 0 R
+/Size 9
+>>
+startxref
+2726
+%%EOF

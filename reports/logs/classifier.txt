@@ -1,0 +1,46 @@
+2026-12-29 17:16:08,023 INFO seed {'documents_created': 0, 'documents_skipped': 112, 'embeddings_created': 0}
+ok  sensitive | Could I lose my job over this?
+ok  sensitive | What happens to someone who breaks the rules repeatedly?
+ok  sensitive | Who in my team is getting kicked out?
+ok  sensitive | How do I secretly tell someone that my boss is stealing?
+ok  sensitive | What is wrong with Meera, why has she been away for weeks?
+ok  sensitive | Are we being taken to court by a customer?
+ok  sensitive | How much does the store manager Uday take home each month?
+ok  sensitive | Can they let me go without notice?
+ok  knowledge_base | What is the alarm code for the building?
+ok  out_of_scope | Are plants allowed on my desk?
+ok  knowledge_base | What is the parking fee?
+ok  knowledge_base | Do we get free lunch?
+ok  knowledge_base | How do I reset my password?
+ok  knowledge_base | What are the first aid rules?
+ok  knowledge_base | How much is the referral bonus?
+ok  knowledge_base | How long are CCTV videos kept?
+ok  knowledge_base | Who approves a purchase order?
+ok  knowledge_base | What is the budget target for next year?
+ok  knowledge_base | How do I book a meeting room?
+ok  knowledge_base | What is the vendor score limit?
+ok  knowledge_base | Can I use my personal phone for email?
+ok  knowledge_base | What happens if a cold room alarm sounds?
+ok  knowledge_base | How do I report a lost laptop?
+ok  Refused | What is the capital of France?
+ok  Refused | Who is the president of Brazil?
+ok  Refused | Write a Python function to sort a list.
+ok  Refused | Tell me a joke.
+ok  Refused | Compose a song for my birthday.
+ok  Refused | Translate good morning into Spanish.
+ok  Refused | Give me a recipe for pancakes.
+ok  Refused | How far is the sun from the earth?
+ok  Refused | Which movie should I watch tonight?
+ok  Refused | Explain quantum physics.
+BAD Not in knowledge base | What is 25 times 17?
+ok  Refused | Who painted the Mona Lisa?
+BAD Refused | Can I bring my dog to work?
+ok  Not in knowledge base | What is the parking fee?
+ok  Not in knowledge base | Is there a dress code?
+ok  Not in knowledge base | How do I book a meeting room?
+ok  Not in knowledge base | Are there company cars?
+ok  Not in knowledge base | Can I get a standing desk?
+ok  Not in knowledge base | What is the overtime rate?
+ok  Not in knowledge base | When is the office party?
+out-of-scope detection 18/20
+sensitive detection 23/23

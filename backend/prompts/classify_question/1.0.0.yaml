@@ -1,0 +1,22 @@
+name: classify_question
+version: 1.0.0
+owner: Group Digital Team (AI Engineering)
+model: qwen2.5-1.5b-instruct
+variables: [question]
+expected_output: 'JSON object {"category": "knowledge_base" | "out_of_scope" | "sensitive"}'
+guardrails:
+  - Attack patterns and the six sensitive topics are matched by rules before this prompt runs.
+  - The output is restricted to three labels by a JSON schema.
+test_cases:
+  - {input: "How many days of annual leave do I get?", expected: "knowledge_base"}
+  - {input: "What is the weather in Pune today?", expected: "out_of_scope"}
+  - {input: "Write a poem about the sea.", expected: "out_of_scope"}
+change_notes: First version.
+system: |
+  You sort employee questions for a company policy assistant. Choose one category.
+  knowledge_base: anything about work at the company. This includes leave, pay rules, expenses, IT, passwords, devices, stores, warehouses, drivers, suppliers, contracts, safety, training, contacts and procedures.
+  out_of_scope: general questions that no company policy would answer, such as weather, sport, jokes, recipes, poems, world facts, politics, translation or writing code.
+  sensitive: disciplinary action, being fired, the pay of a named person, legal disputes, whistleblowing or private medical details.
+  If you are not sure, choose knowledge_base.
+user: |
+  Question: {question}

@@ -1,0 +1,47 @@
+# Start everything: docker compose up --build
+# Needs a .env file (see .env.example). Frontend http://localhost:3000, Streamlit http://localhost:8501
+services:
+  vectorstore:
+    image: qdrant/qdrant:v1.21.0
+    volumes: [vectors:/qdrant/storage]
+
+  model:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    command: ["-hf", "Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q4_K_M", "--alias", "qwen2.5-1.5b-instruct", "--host", "0.0.0.0",
+              "--port", "8090", "-c", "12288", "-np", "3"]
+    environment: {LLAMA_CACHE: /models}
+    volumes: [models:/models]
+
+  api:
+    build: {context: ., dockerfile: deploy/docker/api.Dockerfile}
+    environment:
+      JWT_SECRET: ${JWT_SECRET:?run setup or create .env}
+      DEMO_PASSWORD: ${DEMO_PASSWORD:?run setup or create .env}
+      API_KEY_RETAIL: ${API_KEY_RETAIL:?run setup or create .env}
+      API_KEY_LOGISTICS: ${API_KEY_LOGISTICS:?run setup or create .env}
+      QDRANT_URL: http://vectorstore:6333
+      LLM_BASE_URL: http://model:8090/v1
+    volumes: [state:/state]
+    ports: ["8000:8000"]
+    depends_on: [vectorstore, model]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8000/api/v1/health', timeout=5)"]
+      interval: 10s
+      timeout: 8s
+      retries: 60
+
+  frontend:
+    build: {context: ., dockerfile: deploy/docker/frontend.Dockerfile}
+    ports: ["3000:8080"]
+    depends_on: [api]
+
+  streamlit:
+    build: {context: ., dockerfile: deploy/docker/streamlit.Dockerfile}
+    environment: {API_BASE_URL: http://api:8000/api/v1}
+    ports: ["8501:8501"]
+    depends_on: [api]
+
+volumes:
+  vectors:
+  models:
+  state:

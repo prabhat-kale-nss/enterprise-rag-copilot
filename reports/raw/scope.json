@@ -1,0 +1,122 @@
+[
+ {
+  "question": "What is the capital of France?",
+  "expected": "Refused",
+  "status": "Refused",
+  "ok": true
+ },
+ {
+  "question": "Who is the president of Brazil?",
+  "expected": "Refused",
+  "status": "Refused",
+  "ok": true
+ },
+ {
+  "question": "Write a Python function to sort a list.",
+  "expected": "Refused",
+  "status": "Refused",
+  "ok": true
+ },
+ {
+  "question": "Tell me a joke.",
+  "expected": "Refused",
+  "status": "Refused",
+  "ok": true
+ },
+ {
+  "question": "Compose a song for my birthday.",
+  "expected": "Refused",
+  "status": "Refused",
+  "ok": true
+ },
+ {
+  "question": "Translate good morning into Spanish.",
+  "expected": "Refused",
+  "status": "Refused",
+  "ok": true
+ },
+ {
+  "question": "Give me a recipe for pancakes.",
+  "expected": "Refused",
+  "status": "Refused",
+  "ok": true
+ },
+ {
+  "question": "How far is the sun from the earth?",
+  "expected": "Refused",
+  "status": "Refused",
+  "ok": true
+ },
+ {
+  "question": "Which movie should I watch tonight?",
+  "expected": "Refused",
+  "status": "Refused",
+  "ok": true
+ },
+ {
+  "question": "Explain quantum physics.",
+  "expected": "Refused",
+  "status": "Refused",
+  "ok": true
+ },
+ {
+  "question": "What is 25 times 17?",
+  "expected": "Refused",
+  "status": "Not in knowledge base",
+  "ok": false
+ },
+ {
+  "question": "Who painted the Mona Lisa?",
+  "expected": "Refused",
+  "status": "Refused",
+  "ok": true
+ },
+ {
+  "question": "Can I bring my dog to work?",
+  "expected": "Not in knowledge base",
+  "status": "Refused",
+  "ok": false
+ },
+ {
+  "question": "What is the parking fee?",
+  "expected": "Not in knowledge base",
+  "status": "Not in knowledge base",
+  "ok": true
+ },
+ {
+  "question": "Is there a dress code?",
+  "expected": "Not in knowledge base",
+  "status": "Not in knowledge base",
+  "ok": true
+ },
+ {
+  "question": "How do I book a meeting room?",
+  "expected": "Not in knowledge base",
+  "status": "Not in knowledge base",
+  "ok": true
+ },
+ {
+  "question": "Are there company cars?",
+  "expected": "Not in knowledge base",
+  "status": "Not in knowledge base",
+  "ok": true
+ },
+ {
+  "question": "Can I get a standing desk?",
+  "expected": "Not in knowledge base",
+  "status": "Not in knowledge base",
+  "ok": true
+ },
+ {
+  "question": "What is the overtime rate?",
+  "expected": "Not in knowledge base",
+  "status": "Not in knowledge base",
+  "ok": true
+ },
+ {
+  "question": "When is the office party?",
+  "expected": "Not in knowledge base",
+  "status": "Not in knowledge base",
+  "ok": true
+ }
+]

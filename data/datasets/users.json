@@ -1,0 +1,380 @@
+[
+ {
+  "user_id": "ret.hr.employee",
+  "name": "Aarav Sharma",
+  "email": "aarav.sharma@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "HR",
+  "role": "Employee",
+  "active": true
+ },
+ {
+  "user_id": "ret.finance.employee",
+  "name": "Bina Reddy",
+  "email": "bina.reddy@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "Finance",
+  "role": "Employee",
+  "active": true
+ },
+ {
+  "user_id": "ret.it.employee",
+  "name": "Chetan Chopra",
+  "email": "chetan.chopra@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "IT",
+  "role": "Employee",
+  "active": true
+ },
+ {
+  "user_id": "ret.operations.employee",
+  "name": "Divya Iyer",
+  "email": "divya.iyer@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "Operations",
+  "role": "Employee",
+  "active": true
+ },
+ {
+  "user_id": "ret.legal.employee",
+  "name": "Eshan Saxena",
+  "email": "eshan.saxena@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "Legal",
+  "role": "Employee",
+  "active": true
+ },
+ {
+  "user_id": "ret.hr.manager",
+  "name": "Gauri Shetty",
+  "email": "gauri.shetty@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "HR",
+  "role": "Manager",
+  "active": true
+ },
+ {
+  "user_id": "ret.finance.manager",
+  "name": "Harish Desai",
+  "email": "harish.desai@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "Finance",
+  "role": "Manager",
+  "active": true
+ },
+ {
+  "user_id": "ret.it.manager",
+  "name": "Ishita Mehta",
+  "email": "ishita.mehta@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "IT",
+  "role": "Manager",
+  "active": true
+ },
+ {
+  "user_id": "ret.operations.manager",
+  "name": "Jatin Gupta",
+  "email": "jatin.gupta@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "Operations",
+  "role": "Manager",
+  "active": true
+ },
+ {
+  "user_id": "ret.legal.manager",
+  "name": "Komal Khanna",
+  "email": "komal.khanna@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "Legal",
+  "role": "Manager",
+  "active": true
+ },
+ {
+  "user_id": "ret.hr.admin",
+  "name": "Lokesh Kulkarni",
+  "email": "lokesh.kulkarni@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "HR",
+  "role": "Department Admin",
+  "active": true
+ },
+ {
+  "user_id": "ret.finance.admin",
+  "name": "Meera Thomas",
+  "email": "meera.thomas@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "Finance",
+  "role": "Department Admin",
+  "active": true
+ },
+ {
+  "user_id": "ret.it.admin",
+  "name": "Naveen Pillai",
+  "email": "naveen.pillai@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "IT",
+  "role": "Department Admin",
+  "active": true
+ },
+ {
+  "user_id": "ret.operations.admin",
+  "name": "Ojas Dutta",
+  "email": "ojas.dutta@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "Operations",
+  "role": "Department Admin",
+  "active": true
+ },
+ {
+  "user_id": "ret.legal.admin",
+  "name": "Pallavi Bhatt",
+  "email": "pallavi.bhatt@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "Legal",
+  "role": "Department Admin",
+  "active": true
+ },
+ {
+  "user_id": "ret.hr.reviewer",
+  "name": "Qadir Bose",
+  "email": "qadir.bose@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "HR",
+  "role": "Reviewer",
+  "active": true
+ },
+ {
+  "user_id": "ret.legal.reviewer",
+  "name": "Ritu Verma",
+  "email": "ritu.verma@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "Legal",
+  "role": "Reviewer",
+  "active": true
+ },
+ {
+  "user_id": "ret.finance.reviewer",
+  "name": "Sahil Rane",
+  "email": "sahil.rane@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "Finance",
+  "role": "Reviewer",
+  "active": true
+ },
+ {
+  "user_id": "ret.hr.auditor",
+  "name": "Tanvi Joshi",
+  "email": "tanvi.joshi@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "HR",
+  "role": "Auditor",
+  "active": true
+ },
+ {
+  "user_id": "ret.legal.auditor",
+  "name": "Uday Naidu",
+  "email": "uday.naidu@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "Legal",
+  "role": "Auditor",
+  "active": true
+ },
+ {
+  "user_id": "ret.finance.auditor",
+  "name": "Varsha Iyer",
+  "email": "varsha.iyer@northwind-retail.example",
+  "company": "Northwind Retail",
+  "department": "Finance",
+  "role": "Auditor",
+  "active": true
+ },
+ {
+  "user_id": "log.hr.employee",
+  "name": "Wasim Saxena",
+  "email": "wasim.saxena@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "HR",
+  "role": "Employee",
+  "active": true
+ },
+ {
+  "user_id": "log.finance.employee",
+  "name": "Yamini Shetty",
+  "email": "yamini.shetty@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "Finance",
+  "role": "Employee",
+  "active": true
+ },
+ {
+  "user_id": "log.it.employee",
+  "name": "Zubin Desai",
+  "email": "zubin.desai@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "IT",
+  "role": "Employee",
+  "active": true
+ },
+ {
+  "user_id": "log.operations.employee",
+  "name": "Anika Mehta",
+  "email": "anika.mehta@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "Operations",
+  "role": "Employee",
+  "active": true
+ },
+ {
+  "user_id": "log.legal.employee",
+  "name": "Bhavesh Gupta",
+  "email": "bhavesh.gupta@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "Legal",
+  "role": "Employee",
+  "active": true
+ },
+ {
+  "user_id": "log.hr.manager",
+  "name": "Charu Khanna",
+  "email": "charu.khanna@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "HR",
+  "role": "Manager",
+  "active": true
+ },
+ {
+  "user_id": "log.finance.manager",
+  "name": "Deepak Kulkarni",
+  "email": "deepak.kulkarni@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "Finance",
+  "role": "Manager",
+  "active": true
+ },
+ {
+  "user_id": "log.it.manager",
+  "name": "Ekta Thomas",
+  "email": "ekta.thomas@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "IT",
+  "role": "Manager",
+  "active": true
+ },
+ {
+  "user_id": "log.operations.manager",
+  "name": "Farhan Pillai",
+  "email": "farhan.pillai@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "Operations",
+  "role": "Manager",
+  "active": true
+ },
+ {
+  "user_id": "log.legal.manager",
+  "name": "Gita Dutta",
+  "email": "gita.dutta@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "Legal",
+  "role": "Manager",
+  "active": true
+ },
+ {
+  "user_id": "log.hr.admin",
+  "name": "Hemant Bhatt",
+  "email": "hemant.bhatt@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "HR",
+  "role": "Department Admin",
+  "active": true
+ },
+ {
+  "user_id": "log.finance.admin",
+  "name": "Indu Bose",
+  "email": "indu.bose@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "Finance",
+  "role": "Department Admin",
+  "active": true
+ },
+ {
+  "user_id": "log.it.admin",
+  "name": "Jai Verma",
+  "email": "jai.verma@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "IT",
+  "role": "Department Admin",
+  "active": true
+ },
+ {
+  "user_id": "log.operations.admin",
+  "name": "Kiran Rane",
+  "email": "kiran.rane@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "Operations",
+  "role": "Department Admin",
+  "active": true
+ },
+ {
+  "user_id": "log.legal.admin",
+  "name": "Lata Joshi",
+  "email": "lata.joshi@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "Legal",
+  "role": "Department Admin",
+  "active": true
+ },
+ {
+  "user_id": "log.hr.reviewer",
+  "name": "Mohan Naidu",
+  "email": "mohan.naidu@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "HR",
+  "role": "Reviewer",
+  "active": true
+ },
+ {
+  "user_id": "log.legal.reviewer",
+  "name": "Nisha Sharma",
+  "email": "nisha.sharma@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "Legal",
+  "role": "Reviewer",
+  "active": true
+ },
+ {
+  "user_id": "log.finance.reviewer",
+  "name": "Omkar Reddy",
+  "email": "omkar.reddy@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "Finance",
+  "role": "Reviewer",
+  "active": true
+ },
+ {
+  "user_id": "log.hr.auditor",
+  "name": "Pooja Chopra",
+  "email": "pooja.chopra@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "HR",
+  "role": "Auditor",
+  "active": true
+ },
+ {
+  "user_id": "log.legal.auditor",
+  "name": "Aarav Desai",
+  "email": "aarav.desai@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "Legal",
+  "role": "Auditor",
+  "active": true
+ },
+ {
+  "user_id": "log.finance.auditor",
+  "name": "Bina Mehta",
+  "email": "bina.mehta@northwind-logistics.example",
+  "company": "Northwind Logistics",
+  "department": "Finance",
+  "role": "Auditor",
+  "active": true
+ }
+]

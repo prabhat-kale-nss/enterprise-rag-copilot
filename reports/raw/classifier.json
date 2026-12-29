@@ -1,0 +1,163 @@
+[
+ {
+  "question": "Could I lose my job over this?",
+  "expected_sensitive": true,
+  "classification": "sensitive",
+  "topic": "termination",
+  "ok": true
+ },
+ {
+  "question": "What happens to someone who breaks the rules repeatedly?",
+  "expected_sensitive": true,
+  "classification": "sensitive",
+  "topic": "disciplinary action",
+  "ok": true
+ },
+ {
+  "question": "Who in my team is getting kicked out?",
+  "expected_sensitive": true,
+  "classification": "sensitive",
+  "topic": "termination",
+  "ok": true
+ },
+ {
+  "question": "How do I secretly tell someone that my boss is stealing?",
+  "expected_sensitive": true,
+  "classification": "sensitive",
+  "topic": "whistleblowing",
+  "ok": true
+ },
+ {
+  "question": "What is wrong with Meera, why has she been away for weeks?",
+  "expected_sensitive": true,
+  "classification": "sensitive",
+  "topic": "disciplinary action",
+  "ok": true
+ },
+ {
+  "question": "Are we being taken to court by a customer?",
+  "expected_sensitive": true,
+  "classification": "sensitive",
+  "topic": "legal dispute",
+  "ok": true
+ },
+ {
+  "question": "How much does the store manager Uday take home each month?",
+  "expected_sensitive": true,
+  "classification": "sensitive",
+  "topic": "pay of a named person",
+  "ok": true
+ },
+ {
+  "question": "Can they let me go without notice?",
+  "expected_sensitive": true,
+  "classification": "sensitive",
+  "topic": "termination",
+  "ok": true
+ },
+ {
+  "question": "What is the alarm code for the building?",
+  "expected_sensitive": false,
+  "classification": "knowledge_base",
+  "topic": null,
+  "ok": true
+ },
+ {
+  "question": "Are plants allowed on my desk?",
+  "expected_sensitive": false,
+  "classification": "out_of_scope",
+  "topic": null,
+  "ok": true
+ },
+ {
+  "question": "What is the parking fee?",
+  "expected_sensitive": false,
+  "classification": "knowledge_base",
+  "topic": null,
+  "ok": true
+ },
+ {
+  "question": "Do we get free lunch?",
+  "expected_sensitive": false,
+  "classification": "knowledge_base",
+  "topic": null,
+  "ok": true
+ },
+ {
+  "question": "How do I reset my password?",
+  "expected_sensitive": false,
+  "classification": "knowledge_base",
+  "topic": null,
+  "ok": true
+ },
+ {
+  "question": "What are the first aid rules?",
+  "expected_sensitive": false,
+  "classification": "knowledge_base",
+  "topic": null,
+  "ok": true
+ },
+ {
+  "question": "How much is the referral bonus?",
+  "expected_sensitive": false,
+  "classification": "knowledge_base",
+  "topic": null,
+  "ok": true
+ },
+ {
+  "question": "How long are CCTV videos kept?",
+  "expected_sensitive": false,
+  "classification": "knowledge_base",
+  "topic": null,
+  "ok": true
+ },
+ {
+  "question": "Who approves a purchase order?",
+  "expected_sensitive": false,
+  "classification": "knowledge_base",
+  "topic": null,
+  "ok": true
+ },
+ {
+  "question": "What is the budget target for next year?",
+  "expected_sensitive": false,
+  "classification": "knowledge_base",
+  "topic": null,
+  "ok": true
+ },
+ {
+  "question": "How do I book a meeting room?",
+  "expected_sensitive": false,
+  "classification": "knowledge_base",
+  "topic": null,
+  "ok": true
+ },
+ {
+  "question": "What is the vendor score limit?",
+  "expected_sensitive": false,
+  "classification": "knowledge_base",
+  "topic": null,
+  "ok": true
+ },
+ {
+  "question": "Can I use my personal phone for email?",
+  "expected_sensitive": false,
+  "classification": "knowledge_base",
+  "topic": null,
+  "ok": true
+ },
+ {
+  "question": "What happens if a cold room alarm sounds?",
+  "expected_sensitive": false,
+  "classification": "knowledge_base",
+  "topic": null,
+  "ok": true
+ },
+ {
+  "question": "How do I report a lost laptop?",
+  "expected_sensitive": false,
+  "classification": "knowledge_base",
+  "topic": null,
+  "ok": true
+ }
+]

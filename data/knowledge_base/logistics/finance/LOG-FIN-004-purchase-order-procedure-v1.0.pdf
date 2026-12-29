@@ -1,0 +1,161 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+>>
+endobj
+6 0 obj
+<<
+/Author (Northwind Group \(synthetic\)) /CreationDate (D:20000101000000+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Purchase Order Procedure) /Trapped /False
+>>
+endobj
+7 0 obj
+<<
+/Count 1 /Kids [ 4 0 R ] /Type /Pages
+>>
+endobj
+8 0 obj
+<<
+/Length 1820
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 78 741.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL 105.0948 0 Td (Purchase Order Procedure) Tj T* -105.0948 0 Td ET
+Q
+Q
+q
+1 0 0 1 78 723.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (Northwind Logistics Finance document. Version 1.0, effective from 2025-01-01.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 693.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Approval levels) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 675.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (A purchase order needs approval according to its value.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 669.8898 cm
+Q
+q
+1 0 0 1 78 597.8898 cm
+q
+.827451 .827451 .827451 rg
+n 0 72 262.19 -18 re f*
+0 0 0 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 6 59 Tm (Order value \(INR\)) Tj T* ET
+BT 1 0 0 1 100.24 59 Tm (Approver) Tj T* ET
+BT 1 0 0 1 189.5 59 Tm (Target time) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 6 41 Tm (Up to 75,000) Tj T* ET
+BT 1 0 0 1 100.24 41 Tm (Line manager) Tj T* ET
+BT 1 0 0 1 189.5 41 Tm (2 working days) Tj T* ET
+BT 1 0 0 1 6 23 Tm (Up to 600,000) Tj T* ET
+BT 1 0 0 1 100.24 23 Tm (Department head) Tj T* ET
+BT 1 0 0 1 189.5 23 Tm (4 working days) Tj T* ET
+BT 1 0 0 1 6 5 Tm (Above 600,000) Tj T* ET
+BT 1 0 0 1 100.24 5 Tm (Finance director) Tj T* ET
+BT 1 0 0 1 189.5 5 Tm (6 working days) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.6 w
+n 0 72 m 262.19 72 l S
+n 0 0 m 262.19 0 l S
+n 0 0 m 0 72 l S
+n 262.19 0 m 262.19 72 l S
+n 0 54 m 262.19 54 l S
+n 0 36 m 262.19 36 l S
+n 0 18 m 262.19 18 l S
+n 94.24 0 m 94.24 72 l S
+n 183.5 0 m 183.5 72 l S
+Q
+Q
+Q
+q
+1 0 0 1 78 591.8898 cm
+Q
+q
+1 0 0 1 78 561.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Quotes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 543.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (Orders above INR 250,000 need four written quotes.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000524 00000 n 
+0000000592 00000 n 
+0000000899 00000 n 
+0000000958 00000 n 
+trailer
+<<
+/ID 
+[<f4092e1444cb09d3cf09fa12e514a0bf><f4092e1444cb09d3cf09fa12e514a0bf>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 6 0 R
+/Root 5 0 R
+/Size 9
+>>
+startxref
+2829
+%%EOF

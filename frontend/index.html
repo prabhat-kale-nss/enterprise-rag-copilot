@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Northwind Copilot</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="login-view" class="login">
+    <form id="login-form" class="card">
+      <h1>Northwind Copilot</h1>
+      <p class="muted">Answers from your company's own documents, with sources.</p>
+      <label>Demo account
+        <select id="demo-account"><option value="">Choose an account</option></select>
+      </label>
+      <label>User ID <input id="user-id" autocomplete="username" required></label>
+      <label>Password <input id="password" type="password" autocomplete="current-password" required></label>
+      <button class="primary" type="submit">Sign in</button>
+      <p id="login-error" class="error" role="alert"></p>
+    </form>
+  </main>
+
+  <div id="app-view" hidden>
+    <header>
+      <strong>Northwind Copilot</strong>
+      <nav id="tabs" aria-label="Main"></nav>
+      <div class="who"><span id="who"></span><button id="sign-out">Sign out</button></div>
+    </header>
+
+    <section id="chat" class="page chat-page" hidden>
+      <div id="messages" aria-live="polite"></div>
+      <form id="chat-form">
+        <label class="sr" for="question">Your question</label>
+        <textarea id="question" rows="2" maxlength="500" placeholder="Ask about HR, Finance, IT, Operations or Legal" required></textarea>
+        <button class="primary" type="submit">Ask</button>
+      </form>
+    </section>
+
+    <section id="documents" class="page" hidden>
+      <h2>Documents</h2>
+      <form id="upload-form" class="card row" hidden>
+        <h3 id="upload-heading">Upload a document</h3>
+        <label>Title <input id="doc-title" maxlength="100" required></label>
+        <label>Access level
+          <select id="doc-access"><option>All staff</option><option>Department</option><option>Managers only</option></select>
+        </label>
+        <label>Effective from <input id="doc-date" type="date"></label>
+        <label>File (PDF, DOCX, MD, HTML) <input id="doc-file" type="file" accept=".pdf,.docx,.md,.html,.htm" required></label>
+        <div class="actions">
+          <button class="primary" id="upload-button" type="submit">Upload</button>
+          <button type="button" id="cancel-update" hidden>Cancel update</button>
+        </div>
+      </form>
+      <p id="doc-message" role="status"></p>
+      <label>Find a document <input id="doc-search" type="search" placeholder="Type part of a title"></label>
+      <div class="scroll"><table id="doc-table"></table></div>
+    </section>
+
+    <section id="reviews" class="page" hidden>
+      <h2>Review queue</h2>
+      <p class="muted">The person who asked sees nothing until you decide.</p>
+      <p id="review-message" role="status"></p>
+      <div id="review-list"></div>
+    </section>
+
+    <section id="monitoring" class="page" hidden>
+      <div class="title-row"><h2 id="monitoring-title">Monitoring</h2><button id="refresh-monitoring">Refresh</button></div>
+      <div id="metrics"></div>
+      <h3>Negative feedback to follow up</h3>
+      <div class="scroll"><table id="negative-table"></table></div>
+      <h3>Blocked attacks</h3>
+      <div class="scroll"><table id="security-table"></table></div>
+      <h3>Recent requests</h3>
+      <p class="muted">Select a request ID to trace the answer to its chunks, prompt version and model.</p>
+      <div class="scroll"><table id="request-table"></table></div>
+    </section>
+
+    <section id="audit" class="page" hidden>
+      <h2>Audit log</h2>
+      <div class="scroll"><table id="audit-table"></table></div>
+    </section>
+  </div>
+
+  <dialog id="dialog">
+    <div class="title-row"><h3 id="dialog-title"></h3><button id="dialog-close">Close</button></div>
+    <div id="dialog-body"></div>
+  </dialog>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

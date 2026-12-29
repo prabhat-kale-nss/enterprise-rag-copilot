@@ -1,0 +1,161 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+>>
+endobj
+6 0 obj
+<<
+/Author (Northwind Group \(synthetic\)) /CreationDate (D:20000101000000+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (IT Service Desk Guide) /Trapped /False
+>>
+endobj
+7 0 obj
+<<
+/Count 1 /Kids [ 4 0 R ] /Type /Pages
+>>
+endobj
+8 0 obj
+<<
+/Length 1798
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 78 741.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL 125.0928 0 Td (IT Service Desk Guide) Tj T* -125.0928 0 Td ET
+Q
+Q
+q
+1 0 0 1 78 723.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (Northwind Retail IT document. Version 1.0, effective from 2025-01-01.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 693.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Response times) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 675.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (The IT service desk answers tickets by priority.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 669.8898 cm
+Q
+q
+1 0 0 1 78 597.8898 cm
+q
+.827451 .827451 .827451 rg
+n 0 72 220.49 -18 re f*
+0 0 0 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 6 59 Tm (Priority) Tj T* ET
+BT 1 0 0 1 65.23 59 Tm (First response) Tj T* ET
+BT 1 0 0 1 146.14 59 Tm (Target fix time) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 6 41 Tm (P1 Critical) Tj T* ET
+BT 1 0 0 1 65.23 41 Tm (15 minutes) Tj T* ET
+BT 1 0 0 1 146.14 41 Tm (4 hours) Tj T* ET
+BT 1 0 0 1 6 23 Tm (P2 High) Tj T* ET
+BT 1 0 0 1 65.23 23 Tm (1 hour) Tj T* ET
+BT 1 0 0 1 146.14 23 Tm (8 hours) Tj T* ET
+BT 1 0 0 1 6 5 Tm (P3 Normal) Tj T* ET
+BT 1 0 0 1 65.23 5 Tm (4 hours) Tj T* ET
+BT 1 0 0 1 146.14 5 Tm (3 days) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.6 w
+n 0 72 m 220.49 72 l S
+n 0 0 m 220.49 0 l S
+n 0 0 m 0 72 l S
+n 220.49 0 m 220.49 72 l S
+n 0 54 m 220.49 54 l S
+n 0 36 m 220.49 36 l S
+n 0 18 m 220.49 18 l S
+n 59.23 0 m 59.23 72 l S
+n 140.14 0 m 140.14 72 l S
+Q
+Q
+Q
+q
+1 0 0 1 78 591.8898 cm
+Q
+q
+1 0 0 1 78 561.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Opening a ticket) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 543.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (Open a ticket in the HelpNow portal. The service desk is staffed from 08:00 to 20:00 IST.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000524 00000 n 
+0000000592 00000 n 
+0000000896 00000 n 
+0000000955 00000 n 
+trailer
+<<
+/ID 
+[<8343447833cc15a2addf6f46ba8855de><8343447833cc15a2addf6f46ba8855de>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 6 0 R
+/Root 5 0 R
+/Size 9
+>>
+startxref
+2804
+%%EOF

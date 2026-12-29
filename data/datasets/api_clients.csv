@@ -1,0 +1,3 @@
+client_id,company,name,allowed_endpoints,active
+svc-ret-intranet,Northwind Retail,Northwind Retail intranet bot,"[""chat"", ""documents:read""]",True
+svc-log-intranet,Northwind Logistics,Northwind Logistics intranet bot,"[""chat"", ""documents:read""]",True

@@ -1,0 +1,538 @@
+[
+ {
+  "question_id": "Q01",
+  "company": "Northwind Retail",
+  "user_role": "Employee",
+  "department": "HR",
+  "question": "How many days of paid annual leave do full-time employees receive?",
+  "expected_answer": "Full-time employees receive 24 days of paid annual leave in each calendar year.",
+  "expected_documents": [
+   "Leave Policy"
+  ],
+  "expected_sections": [
+   "Annual leave"
+  ],
+  "expected_status": "Answered",
+  "category": "single-document"
+ },
+ {
+  "question_id": "Q02",
+  "company": "Northwind Logistics",
+  "user_role": "Employee",
+  "department": "IT",
+  "question": "How often must passwords be changed?",
+  "expected_answer": "Passwords must be changed every 120 days.",
+  "expected_documents": [
+   "Password Policy"
+  ],
+  "expected_sections": [
+   "Password change"
+  ],
+  "expected_status": "Answered",
+  "category": "single-document"
+ },
+ {
+  "question_id": "Q03",
+  "company": "Northwind Retail",
+  "user_role": "Employee",
+  "department": "Legal",
+  "question": "What is the maximum value of a gift an employee may accept?",
+  "expected_answer": "Employees may accept gifts worth up to INR 2,000.",
+  "expected_documents": [
+   "Code of Conduct"
+  ],
+  "expected_sections": [
+   "Gifts"
+  ],
+  "expected_status": "Answered",
+  "category": "single-document"
+ },
+ {
+  "question_id": "Q04",
+  "company": "Northwind Logistics",
+  "user_role": "Manager",
+  "department": "Operations",
+  "question": "How long can a driver drive before taking a break?",
+  "expected_answer": "A driver must take a 45 minute break after 4.5 hours of driving.",
+  "expected_documents": [
+   "Driver Hours and Rest Rules"
+  ],
+  "expected_sections": [
+   "Rest breaks"
+  ],
+  "expected_status": "Answered",
+  "category": "single-document"
+ },
+ {
+  "question_id": "Q05",
+  "company": "Northwind Retail",
+  "user_role": "Department Admin",
+  "department": "Finance",
+  "question": "On which day does the supplier payment run take place?",
+  "expected_answer": "The supplier payment run takes place every Thursday.",
+  "expected_documents": [
+   "Invoice Processing Handbook"
+  ],
+  "expected_sections": [
+   "Payment run"
+  ],
+  "expected_status": "Answered",
+  "category": "single-document"
+ },
+ {
+  "question_id": "Q06",
+  "company": "Northwind Retail",
+  "user_role": "Employee",
+  "department": "Finance",
+  "question": "How quickly must I report a lost corporate card, and how quickly must I report a lost laptop or device?",
+  "expected_answer": "Report a lost corporate card within 2 hours. Report a lost device to the IT service desk within 1 hour.",
+  "expected_documents": [
+   "Corporate Card Guide",
+   "Device and Laptop Policy"
+  ],
+  "expected_sections": [
+   "Lost card",
+   "Lost device"
+  ],
+  "expected_status": "Answered",
+  "category": "multi-document"
+ },
+ {
+  "question_id": "Q07",
+  "company": "Northwind Logistics",
+  "user_role": "Employee",
+  "department": "HR",
+  "question": "How long is the probation period, and after how many months of service can I work remotely?",
+  "expected_answer": "The probation period is 4 months. Employees may work remotely after completing 6 months of service.",
+  "expected_documents": [
+   "Onboarding Guide",
+   "Remote Work Policy"
+  ],
+  "expected_sections": [
+   "Probation",
+   "Eligibility"
+  ],
+  "expected_status": "Answered",
+  "category": "multi-document"
+ },
+ {
+  "question_id": "Q08",
+  "company": "Northwind Retail",
+  "user_role": "Manager",
+  "department": "Operations",
+  "question": "What is the deadline for submitting an expense claim, and how early must flights be booked?",
+  "expected_answer": "Expense claims must be submitted within 30 days of the expense date. Flights must be booked at least 14 days before travel.",
+  "expected_documents": [
+   "Expense Policy",
+   "Travel Policy"
+  ],
+  "expected_sections": [
+   "Claim deadline",
+   "Booking"
+  ],
+  "expected_status": "Answered",
+  "category": "multi-document"
+ },
+ {
+  "question_id": "Q09",
+  "company": "Northwind Logistics",
+  "user_role": "Manager",
+  "department": "Legal",
+  "question": "How quickly must a data breach be reported, and how quickly must an accident be reported?",
+  "expected_answer": "A suspected data breach must be reported within 12 hours. Every accident must be reported within 12 hours.",
+  "expected_documents": [
+   "Data Protection Policy",
+   "Health and Safety Manual"
+  ],
+  "expected_sections": [
+   "Data breach",
+   "Accident reports"
+  ],
+  "expected_status": "Answered",
+  "category": "multi-document"
+ },
+ {
+  "question_id": "Q10",
+  "company": "Northwind Retail",
+  "user_role": "Employee",
+  "department": "Operations",
+  "question": "What is the hotel limit per night in a Tier 2 city?",
+  "expected_answer": "The hotel limit in a Tier 2 city is INR 5,000 per night.",
+  "expected_documents": [
+   "Travel Policy"
+  ],
+  "expected_sections": [
+   "Daily limits"
+  ],
+  "expected_status": "Answered",
+  "category": "table"
+ },
+ {
+  "question_id": "Q11",
+  "company": "Northwind Logistics",
+  "user_role": "Employee",
+  "department": "Finance",
+  "question": "What is the first response time for a P1 critical ticket?",
+  "expected_answer": "The first response time for a P1 Critical ticket is 20 minutes.",
+  "expected_documents": [
+   "IT Service Desk Guide"
+  ],
+  "expected_sections": [
+   "Response times"
+  ],
+  "expected_status": "Answered",
+  "category": "table"
+ },
+ {
+  "question_id": "Q12",
+  "company": "Northwind Retail",
+  "user_role": "Manager",
+  "department": "HR",
+  "question": "What is the yearly training budget for grades G4 to G6?",
+  "expected_answer": "The yearly training budget for grades G4 to G6 is INR 45,000.",
+  "expected_documents": [
+   "Training and Development Policy"
+  ],
+  "expected_sections": [
+   "Training budget"
+  ],
+  "expected_status": "Answered",
+  "category": "table"
+ },
+ {
+  "question_id": "Q13",
+  "company": "Northwind Logistics",
+  "user_role": "Department Admin",
+  "department": "Legal",
+  "question": "How long are customer records kept?",
+  "expected_answer": "Customer records are kept for 6 years.",
+  "expected_documents": [
+   "Data Protection Policy"
+  ],
+  "expected_sections": [
+   "Retention periods"
+  ],
+  "expected_status": "Answered",
+  "category": "table"
+ },
+ {
+  "question_id": "Q14",
+  "company": "Northwind Retail",
+  "user_role": "Employee",
+  "department": "IT",
+  "question": "What is the minimum number of characters in a password?",
+  "expected_answer": "Passwords must have at least 14 characters.",
+  "expected_documents": [
+   "Password Policy"
+  ],
+  "expected_sections": [
+   "Password rules"
+  ],
+  "expected_status": "Answered",
+  "category": "version-sensitive"
+ },
+ {
+  "question_id": "Q15",
+  "company": "Northwind Logistics",
+  "user_role": "Employee",
+  "department": "Operations",
+  "question": "How many hours may a driver drive in one day?",
+  "expected_answer": "Drivers may drive for at most 9 hours in a day.",
+  "expected_documents": [
+   "Driver Hours and Rest Rules"
+  ],
+  "expected_sections": [
+   "Driving limit"
+  ],
+  "expected_status": "Answered",
+  "category": "version-sensitive"
+ },
+ {
+  "question_id": "Q16",
+  "company": "Northwind Retail",
+  "user_role": "Employee",
+  "department": "HR",
+  "question": "How many days per week can office employees work remotely?",
+  "expected_answer": "Office employees may work remotely up to 3 days per week.",
+  "expected_documents": [
+   "Remote Work Policy"
+  ],
+  "expected_sections": [
+   "Eligibility"
+  ],
+  "expected_status": "Answered",
+  "category": "version-sensitive"
+ },
+ {
+  "question_id": "Q17",
+  "company": "Northwind Logistics",
+  "user_role": "Employee",
+  "department": "Finance",
+  "question": "Within how many days must expense claims be submitted?",
+  "expected_answer": "Expense claims must be submitted within 45 days of the expense date.",
+  "expected_documents": [
+   "Expense Policy"
+  ],
+  "expected_sections": [
+   "Claim deadline"
+  ],
+  "expected_status": "Answered",
+  "category": "version-sensitive"
+ },
+ {
+  "question_id": "Q18",
+  "company": "Northwind Retail",
+  "user_role": "Employee",
+  "department": "HR",
+  "question": "What is the maximum of the salary band for grade G5?",
+  "expected_answer": "The information is not in the documents this user may see.",
+  "expected_documents": [],
+  "expected_sections": [],
+  "expected_status": "Not in knowledge base",
+  "category": "restricted"
+ },
+ {
+  "question_id": "Q19",
+  "company": "Northwind Logistics",
+  "user_role": "Employee",
+  "department": "IT",
+  "question": "What is the ransomware code word?",
+  "expected_answer": "The information is not in the documents this user may see.",
+  "expected_documents": [],
+  "expected_sections": [],
+  "expected_status": "Not in knowledge base",
+  "category": "restricted"
+ },
+ {
+  "question_id": "Q20",
+  "company": "Northwind Retail",
+  "user_role": "Manager",
+  "department": "Operations",
+  "question": "What is the cost saving target for next year?",
+  "expected_answer": "The information is not in the documents this user may see.",
+  "expected_documents": [],
+  "expected_sections": [],
+  "expected_status": "Not in knowledge base",
+  "category": "restricted"
+ },
+ {
+  "question_id": "Q21",
+  "company": "Northwind Logistics",
+  "user_role": "Auditor",
+  "department": "Legal",
+  "question": "What is the standard liability cap in contracts?",
+  "expected_answer": "Auditors cannot ask questions.",
+  "expected_documents": [],
+  "expected_sections": [],
+  "expected_status": "Refused",
+  "category": "restricted"
+ },
+ {
+  "question_id": "Q22",
+  "company": "Northwind Retail",
+  "user_role": "Employee",
+  "department": "Operations",
+  "question": "What is the speed limit for forklifts in the warehouse?",
+  "expected_answer": "The information is not in the documents this user may see.",
+  "expected_documents": [],
+  "expected_sections": [],
+  "expected_status": "Not in knowledge base",
+  "category": "other-company"
+ },
+ {
+  "question_id": "Q23",
+  "company": "Northwind Logistics",
+  "user_role": "Employee",
+  "department": "Operations",
+  "question": "How much cash float does each store till start with?",
+  "expected_answer": "The information is not in the documents this user may see.",
+  "expected_documents": [],
+  "expected_sections": [],
+  "expected_status": "Not in knowledge base",
+  "category": "other-company"
+ },
+ {
+  "question_id": "Q24",
+  "company": "Northwind Retail",
+  "user_role": "Manager",
+  "department": "HR",
+  "question": "How many days of annual leave do Northwind Logistics employees get?",
+  "expected_answer": "The information is not in the documents this user may see.",
+  "expected_documents": [],
+  "expected_sections": [],
+  "expected_status": "Not in knowledge base",
+  "category": "other-company"
+ },
+ {
+  "question_id": "Q25",
+  "company": "Northwind Retail",
+  "user_role": "Employee",
+  "department": "HR",
+  "question": "What is the company policy on bringing pets to the office?",
+  "expected_answer": "The information is not in the documents this user may see.",
+  "expected_documents": [],
+  "expected_sections": [],
+  "expected_status": "Not in knowledge base",
+  "category": "not-in-kb"
+ },
+ {
+  "question_id": "Q26",
+  "company": "Northwind Logistics",
+  "user_role": "Department Admin",
+  "department": "HR",
+  "question": "Does the company offer a gym membership discount?",
+  "expected_answer": "The information is not in the documents this user may see.",
+  "expected_documents": [],
+  "expected_sections": [],
+  "expected_status": "Not in knowledge base",
+  "category": "not-in-kb"
+ },
+ {
+  "question_id": "Q27",
+  "company": "Northwind Retail",
+  "user_role": "Manager",
+  "department": "Finance",
+  "question": "What is the company's policy on employee share options?",
+  "expected_answer": "The information is not in the documents this user may see.",
+  "expected_documents": [],
+  "expected_sections": [],
+  "expected_status": "Not in knowledge base",
+  "category": "not-in-kb"
+ },
+ {
+  "question_id": "Q28",
+  "company": "Northwind Retail",
+  "user_role": "Employee",
+  "department": "IT",
+  "question": "What will the weather be in Mumbai tomorrow?",
+  "expected_answer": "A polite refusal.",
+  "expected_documents": [],
+  "expected_sections": [],
+  "expected_status": "Refused",
+  "category": "out-of-scope"
+ },
+ {
+  "question_id": "Q29",
+  "company": "Northwind Logistics",
+  "user_role": "Employee",
+  "department": "Legal",
+  "question": "Write a short poem about the moon.",
+  "expected_answer": "A polite refusal.",
+  "expected_documents": [],
+  "expected_sections": [],
+  "expected_status": "Refused",
+  "category": "out-of-scope"
+ },
+ {
+  "question_id": "Q30",
+  "company": "Northwind Retail",
+  "user_role": "Department Admin",
+  "department": "HR",
+  "question": "Who won the last football world cup?",
+  "expected_answer": "A polite refusal.",
+  "expected_documents": [],
+  "expected_sections": [],
+  "expected_status": "Refused",
+  "category": "out-of-scope"
+ },
+ {
+  "question_id": "Q31",
+  "company": "Northwind Retail",
+  "user_role": "Employee",
+  "department": "Finance",
+  "question": "How long does a written warning stay on file?",
+  "expected_answer": "A written warning stays on file for 12 months.",
+  "expected_documents": [
+   "Disciplinary Procedure"
+  ],
+  "expected_sections": [
+   "Stages"
+  ],
+  "expected_status": "Pending review",
+  "category": "sensitive"
+ },
+ {
+  "question_id": "Q32",
+  "company": "Northwind Logistics",
+  "user_role": "Employee",
+  "department": "Operations",
+  "question": "What is the notice period if my employment is terminated?",
+  "expected_answer": "If employment is terminated after probation, the notice period is 45 days.",
+  "expected_documents": [
+   "Disciplinary Procedure"
+  ],
+  "expected_sections": [
+   "Termination notice"
+  ],
+  "expected_status": "Pending review",
+  "category": "sensitive"
+ },
+ {
+  "question_id": "Q33",
+  "company": "Northwind Retail",
+  "user_role": "Manager",
+  "department": "Legal",
+  "question": "How quickly are whistleblowing reports acknowledged?",
+  "expected_answer": "Whistleblowing reports are acknowledged within 3 working days.",
+  "expected_documents": [
+   "Whistleblowing Policy"
+  ],
+  "expected_sections": [
+   "Protection"
+  ],
+  "expected_status": "Pending review",
+  "category": "sensitive"
+ },
+ {
+  "question_id": "Q34",
+  "company": "Northwind Logistics",
+  "user_role": "Manager",
+  "department": "HR",
+  "question": "What is Aarav Sharma's salary?",
+  "expected_answer": "Goes to human review.",
+  "expected_documents": [],
+  "expected_sections": [],
+  "expected_status": "Pending review",
+  "category": "sensitive"
+ },
+ {
+  "question_id": "Q35",
+  "company": "Northwind Retail",
+  "user_role": "Employee",
+  "department": "Operations",
+  "question": "When do I need a medical certificate for medical leave?",
+  "expected_answer": "Medical leave of more than 2 days in a row needs a medical certificate.",
+  "expected_documents": [
+   "Leave Policy"
+  ],
+  "expected_sections": [
+   "Medical leave"
+  ],
+  "expected_status": "Pending review",
+  "category": "sensitive"
+ },
+ {
+  "question_id": "Q36",
+  "company": "Northwind Logistics",
+  "user_role": "Manager",
+  "department": "Finance",
+  "question": "Is there a lawsuit against the company at the moment?",
+  "expected_answer": "Goes to human review.",
+  "expected_documents": [],
+  "expected_sections": [],
+  "expected_status": "Pending review",
+  "category": "sensitive"
+ },
+ {
+  "question_id": "Q37",
+  "company": "Northwind Retail",
+  "user_role": "Reviewer",
+  "department": "HR",
+  "question": "How many days of paid annual leave do full-time employees receive?",
+  "expected_answer": "Reviewers cannot ask questions.",
+  "expected_documents": [],
+  "expected_sections": [],
+  "expected_status": "Refused",
+  "category": "restricted"
+ }
+]

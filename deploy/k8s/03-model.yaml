@@ -1,0 +1,51 @@
+# The local LLM. Remove this file and change LLM_BASE_URL to use another OpenAI-compatible service.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata: {name: model-files, namespace: copilot}
+spec:
+  accessModes: [ReadWriteOnce]
+  resources: {requests: {storage: 3Gi}}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: model, namespace: copilot}
+spec:
+  replicas: 1
+  strategy: {type: Recreate}
+  selector: {matchLabels: {app: model}}
+  template:
+    metadata: {labels: {app: model}}
+    spec:
+      containers:
+        - name: llama
+          image: ghcr.io/ggml-org/llama.cpp:server
+          args: ["-hf", "Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q4_K_M", "--alias", "qwen2.5-1.5b-instruct", "--host", "0.0.0.0",
+                 "--port", "8090", "-c", "12288", "-np", "3"]
+          env: [{name: LLAMA_CACHE, value: /models}]
+          ports: [{containerPort: 8090}]
+          volumeMounts: [{name: models, mountPath: /models}]
+          resources:
+            requests: {cpu: "1", memory: 2Gi}
+            limits: {cpu: "4", memory: 4Gi}
+          startupProbe:  # the first start downloads about 1 GB
+            httpGet: {path: /health, port: 8090}
+            periodSeconds: 10
+            failureThreshold: 120
+          livenessProbe:
+            httpGet: {path: /health, port: 8090}
+            periodSeconds: 20
+            timeoutSeconds: 5
+          readinessProbe:
+            httpGet: {path: /health, port: 8090}
+            periodSeconds: 10
+            timeoutSeconds: 5
+      volumes:
+        - name: models
+          persistentVolumeClaim: {claimName: model-files}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: model, namespace: copilot}
+spec:
+  selector: {app: model}
+  ports: [{port: 8090, targetPort: 8090}]

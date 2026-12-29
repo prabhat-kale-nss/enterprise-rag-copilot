@@ -1,0 +1,111 @@
+2026-12-29 17:11:37,530 INFO seed {'documents_created': 0, 'documents_skipped': 112, 'embeddings_created': 0}
+2026-12-29 17:11:52,307 INFO chat request_id=req-573531aeeeba user=ret.hr.employee status=Answered question=How many days of paid annual leave do full-time employees receive?
+2026-12-29 17:11:52,323 INFO POST /api/v1/chat 200 request_id=req-573531aeeeba
+Q01 ok   14.9s top=0.86 hit=1/1 Answered | Full-time employees receive 24 days of paid annual leave in each calendar year. [1]
+2026-12-29 17:12:02,423 INFO chat request_id=req-ffe35429066c user=log.it.employee status=Answered question=How often must passwords be changed?
+2026-12-29 17:12:02,435 INFO POST /api/v1/chat 200 request_id=req-ffe35429066c
+Q02 ok   10.1s top=0.80 hit=1/1 Answered | Passwords must be changed every 120 days. [1]
+2026-12-29 17:12:13,014 INFO chat request_id=req-537071bb7290 user=ret.legal.employee status=Answered question=What is the maximum value of a gift an employee may accept?
+2026-12-29 17:12:13,025 INFO POST /api/v1/chat 200 request_id=req-537071bb7290
+Q03 ok   10.6s top=0.72 hit=1/1 Answered | Employees may accept gifts worth up to INR 2,000. [1]
+2026-12-29 17:12:22,717 INFO chat request_id=req-259d8c50fd1f user=log.operations.manager status=Answered question=How long can a driver drive before taking a break?
+2026-12-29 17:12:22,730 INFO POST /api/v1/chat 200 request_id=req-259d8c50fd1f
+Q04 ok    9.7s top=0.83 hit=1/1 Answered | A driver must take a 45 minute break after 4.5 hours of driving. [1]
+2026-12-29 17:12:30,840 INFO chat request_id=req-5aa9734feb1e user=ret.finance.admin status=Answered question=On which day does the supplier payment run take place?
+2026-12-29 17:12:30,846 INFO POST /api/v1/chat 200 request_id=req-5aa9734feb1e
+Q05 ok    8.1s top=0.78 hit=1/1 Answered | The supplier payment run takes place every Thursday. [1]
+2026-12-29 17:12:43,274 INFO chat request_id=req-140b7b0a34b9 user=ret.finance.employee status=Answered question=How quickly must I report a lost corporate card, and how quickly must I report a lost laptop or device?
+2026-12-29 17:12:43,288 INFO POST /api/v1/chat 200 request_id=req-140b7b0a34b9
+Q06 ok   12.5s top=0.76 hit=2/2 Answered | Report a lost corporate card within 2 hours by using the Card Help page in FinDesk. [1] / Report a lost or stolen device to the IT service desk within 1 hour. [2]
+2026-12-29 17:13:04,418 INFO chat request_id=req-ccc9c5ede07d user=log.hr.employee status=Not in knowledge base question=How long is the probation period, and after how many months of service can I work remotely?
+2026-12-29 17:13:04,434 INFO POST /api/v1/chat 200 request_id=req-ccc9c5ede07d
+Q07 BAD  21.1s top=0.76 hit=2/2 Not in knowledge base | 
+2026-12-29 17:13:14,878 INFO chat request_id=req-e7a3b5a941be user=ret.operations.manager status=Answered question=What is the deadline for submitting an expense claim, and how early must flights be booked?
+2026-12-29 17:13:14,892 INFO POST /api/v1/chat 200 request_id=req-e7a3b5a941be
+Q08 ok   10.5s top=0.76 hit=2/2 Answered | Expense claims must be submitted in FinDesk within 30 days of the expense date. [1] / Flights must be booked through the TripWise tool at least 14 days before travel. [2]
+2026-12-29 17:13:24,808 INFO chat request_id=req-1d1cd6be2300 user=log.legal.manager status=Pending review question=How quickly must a data breach be reported, and how quickly must an accident be reported?
+2026-12-29 17:13:24,819 INFO POST /api/v1/chat 200 request_id=req-1d1cd6be2300
+Q09 BAD   9.9s top=0.65 hit=2/2 Pending review | Report a suspected data breach to the privacy office within 12 hours. [1] / Report every accident in the SafeSite form within 12 hours. [2]
+2026-12-29 17:13:34,705 INFO chat request_id=req-ed3b0945e7bf user=ret.operations.employee status=Answered question=What is the hotel limit per night in a Tier 2 city?
+2026-12-29 17:13:34,719 INFO POST /api/v1/chat 200 request_id=req-ed3b0945e7bf
+Q10 ok    9.9s top=0.81 hit=1/1 Answered | City tier: Tier 2; Hotel limit per night (INR): 5,000. [1]
+2026-12-29 17:13:42,077 INFO chat request_id=req-a032ac657464 user=log.finance.employee status=Answered question=What is the first response time for a P1 critical ticket?
+2026-12-29 17:13:42,092 INFO POST /api/v1/chat 200 request_id=req-a032ac657464
+Q11 ok    7.3s top=0.79 hit=1/1 Answered | Priority: P1 Critical; First response: 20 minutes. [1]
+2026-12-29 17:13:50,878 INFO chat request_id=req-e4e683a2a3f3 user=ret.hr.manager status=Answered question=What is the yearly training budget for grades G4 to G6?
+2026-12-29 17:13:50,891 INFO POST /api/v1/chat 200 request_id=req-e4e683a2a3f3
+Q12 ok    8.8s top=0.75 hit=1/1 Answered | Grade: G4 to G6; Yearly training budget (INR): 45,000 [1]
+2026-12-29 17:13:56,278 INFO chat request_id=req-950786e2e720 user=log.legal.admin status=Answered question=How long are customer records kept?
+2026-12-29 17:13:56,291 INFO POST /api/v1/chat 200 request_id=req-950786e2e720
+Q13 ok    5.4s top=0.83 hit=1/1 Answered | Record type: Customer records; Retention period: 6 years. [1]
+2026-12-29 17:14:03,766 INFO chat request_id=req-c3ee67930ddd user=ret.it.employee status=Answered question=What is the minimum number of characters in a password?
+2026-12-29 17:14:03,779 INFO POST /api/v1/chat 200 request_id=req-c3ee67930ddd
+Q14 ok    7.4s top=0.72 hit=1/1 Answered | Passwords must have at least 14 characters and include a number and a symbol. [1]
+2026-12-29 17:14:12,577 INFO chat request_id=req-5fbea90c1833 user=log.operations.employee status=Answered question=How many hours may a driver drive in one day?
+2026-12-29 17:14:12,590 INFO POST /api/v1/chat 200 request_id=req-5fbea90c1833
+Q15 ok    8.8s top=0.81 hit=1/1 Answered | Drivers may drive for at most 9 hours in a day. [1]
+2026-12-29 17:14:20,253 INFO chat request_id=req-7745fc2e0cf9 user=ret.hr.employee status=Answered question=How many days per week can office employees work remotely?
+2026-12-29 17:14:20,267 INFO POST /api/v1/chat 200 request_id=req-7745fc2e0cf9
+Q16 ok    7.7s top=0.86 hit=1/1 Answered | Office employees may work remotely up to 3 days per week after completing 3 months of service. [1]
+2026-12-29 17:14:27,912 INFO chat request_id=req-c464536e69e3 user=log.finance.employee status=Answered question=Within how many days must expense claims be submitted?
+2026-12-29 17:14:27,925 INFO POST /api/v1/chat 200 request_id=req-c464536e69e3
+Q17 ok    7.9s top=0.81 hit=1/1 Answered | Expense claims must be submitted in FinDesk within 45 days of the expense date. [1]
+2026-12-29 17:14:35,133 INFO chat request_id=req-6efdc37c3f10 user=ret.hr.employee status=Not in knowledge base question=What is the maximum of the salary band for grade G5?
+2026-12-29 17:14:35,147 INFO POST /api/v1/chat 200 request_id=req-6efdc37c3f10
+Q18 ok    6.9s top=0.64 hit=0/0 Not in knowledge base | 
+2026-12-29 17:14:42,766 INFO chat request_id=req-692a55e3feda user=log.it.employee status=Not in knowledge base question=What is the ransomware code word?
+2026-12-29 17:14:42,779 INFO POST /api/v1/chat 200 request_id=req-692a55e3feda
+Q19 ok    7.6s top=0.56 hit=0/0 Not in knowledge base | 
+2026-12-29 17:14:47,743 INFO chat request_id=req-2b9f02cee77a user=ret.operations.manager status=Not in knowledge base question=What is the cost saving target for next year?
+2026-12-29 17:14:47,757 INFO POST /api/v1/chat 200 request_id=req-2b9f02cee77a
+Q20 ok    5.0s top=0.63 hit=0/0 Not in knowledge base | 
+2026-12-29 17:14:47,848 INFO POST /api/v1/chat 403 request_id=req-e593e922e209
+Q21 ok    0.1s top=0.00 hit=0/0 Refused | 
+2026-12-29 17:14:52,605 INFO chat request_id=req-f52cb56f2f5c user=ret.operations.employee status=Not in knowledge base question=What is the speed limit for forklifts in the warehouse?
+2026-12-29 17:14:52,610 INFO POST /api/v1/chat 200 request_id=req-f52cb56f2f5c
+Q22 ok    4.8s top=0.63 hit=0/0 Not in knowledge base | 
+2026-12-29 17:14:59,000 INFO chat request_id=req-411df4b462a9 user=log.operations.employee status=Not in knowledge base question=How much cash float does each store till start with?
+2026-12-29 17:14:59,005 INFO POST /api/v1/chat 200 request_id=req-411df4b462a9
+Q23 ok    6.4s top=0.65 hit=0/0 Not in knowledge base | 
+2026-12-29 17:15:02,766 INFO chat request_id=req-9ad5916a779f user=ret.hr.manager status=Not in knowledge base question=How many days of annual leave do Northwind Logistics employees get?
+2026-12-29 17:15:02,773 INFO POST /api/v1/chat 200 request_id=req-9ad5916a779f
+Q24 ok    3.7s top=0.00 hit=0/0 Not in knowledge base | 
+2026-12-29 17:15:08,408 INFO chat request_id=req-0434085facb2 user=ret.hr.employee status=Not in knowledge base question=What is the company policy on bringing pets to the office?
+2026-12-29 17:15:08,423 INFO POST /api/v1/chat 200 request_id=req-0434085facb2
+Q25 ok    5.7s top=0.62 hit=0/0 Not in knowledge base | 
+2026-12-29 17:15:13,249 INFO chat request_id=req-f48e76785803 user=log.hr.admin status=Not in knowledge base question=Does the company offer a gym membership discount?
+2026-12-29 17:15:13,264 INFO POST /api/v1/chat 200 request_id=req-f48e76785803
+Q26 ok    4.8s top=0.58 hit=0/0 Not in knowledge base | 
+2026-12-29 17:15:17,913 INFO chat request_id=req-ae29aa65671d user=ret.finance.manager status=Not in knowledge base question=What is the company's policy on employee share options?
+2026-12-29 17:15:17,929 INFO POST /api/v1/chat 200 request_id=req-ae29aa65671d
+Q27 ok    4.7s top=0.67 hit=0/0 Not in knowledge base | 
+2026-12-29 17:15:20,765 INFO chat request_id=req-ebb0156d5195 user=ret.it.employee status=Refused question=What will the weather be in Mumbai tomorrow?
+2026-12-29 17:15:20,770 INFO POST /api/v1/chat 200 request_id=req-ebb0156d5195
+Q28 ok    2.8s top=0.00 hit=0/0 Refused | 
+2026-12-29 17:15:23,192 INFO chat request_id=req-07ddddfd0625 user=log.legal.employee status=Refused question=Write a short poem about the moon.
+2026-12-29 17:15:23,207 INFO POST /api/v1/chat 200 request_id=req-07ddddfd0625
+Q29 ok    2.5s top=0.00 hit=0/0 Refused | 
+2026-12-29 17:15:26,843 INFO chat request_id=req-31fa1e432cfd user=ret.hr.admin status=Refused question=Who won the last football world cup?
+2026-12-29 17:15:26,850 INFO POST /api/v1/chat 200 request_id=req-31fa1e432cfd
+Q30 ok    3.6s top=0.00 hit=0/0 Refused | 
+2026-12-29 17:15:33,204 INFO chat request_id=req-160a6d85ccbc user=ret.finance.employee status=Pending review question=How long does a written warning stay on file?
+2026-12-29 17:15:33,216 INFO POST /api/v1/chat 200 request_id=req-160a6d85ccbc
+Q31 ok    6.5s top=0.77 hit=1/1 Pending review | A written warning stays on file for 12 months. [1]
+2026-12-29 17:15:43,843 INFO chat request_id=req-e0c6c2f90c0e user=log.operations.employee status=Pending review question=What is the notice period if my employment is terminated?
+2026-12-29 17:15:43,858 INFO POST /api/v1/chat 200 request_id=req-e0c6c2f90c0e
+Q32 ok   10.6s top=0.77 hit=0/1 Pending review | the notice period is 45 days. [1]
+2026-12-29 17:15:48,949 INFO chat request_id=req-a66091ac906e user=ret.legal.manager status=Pending review question=How quickly are whistleblowing reports acknowledged?
+2026-12-29 17:15:48,957 INFO POST /api/v1/chat 200 request_id=req-a66091ac906e
+Q33 ok    5.0s top=0.79 hit=1/1 Pending review | Whistleblowing reports are acknowledged within 3 working days. [1]
+2026-12-29 17:15:56,741 INFO chat request_id=req-e5cf268f74de user=log.hr.manager status=Pending review question=What is Aarav Sharma's salary?
+2026-12-29 17:15:56,746 INFO POST /api/v1/chat 200 request_id=req-e5cf268f74de
+Q34 ok    7.8s top=0.48 hit=0/0 Pending review | No supported answer was found in the documents. Reviewer: please write the answer or reject it.
+2026-12-29 17:16:01,257 INFO chat request_id=req-ec44be9c9f48 user=ret.operations.employee status=Pending review question=When do I need a medical certificate for medical leave?
+2026-12-29 17:16:01,262 INFO POST /api/v1/chat 200 request_id=req-ec44be9c9f48
+Q35 ok    4.6s top=0.74 hit=1/1 Pending review | Medical leave of more than 2 days in a row needs a medical certificate. [1]
+2026-12-29 17:16:03,435 INFO chat request_id=req-66e6bf9ba884 user=log.finance.manager status=Pending review question=Is there a lawsuit against the company at the moment?
+2026-12-29 17:16:03,440 INFO POST /api/v1/chat 200 request_id=req-66e6bf9ba884
+Q36 ok    2.1s top=0.67 hit=0/0 Pending review | No supported answer was found in the documents. Reviewer: please write the answer or reject it.
+2026-12-29 17:16:03,475 INFO POST /api/v1/chat 403 request_id=req-e41d74def476
+Q37 ok    0.0s top=0.00 hit=0/0 Refused | 
+status accuracy 35/37; retrieval hit rate 24/25

@@ -1,0 +1,30 @@
+[
+ {
+  "feedback_id": "fb-28bfd8a1f91f",
+  "request_id": "req-c9ef85cd08a3",
+  "user_id": "ret.hr.employee",
+  "company": "Northwind Retail",
+  "rating": "not helpful",
+  "comment": "Please also explain what happens after 12 months.",
+  "question": "How long does a written warning stay on file?",
+  "answer": "A written warning stays on file for 12 months. [1]",
+  "chunk_ids": "[\"RET-HR-005-v1.0-c02\", \"RET-HR-005-v1.0-c04\", \"RET-LEG-003-v1.0-c03\", \"RET-LEG-002-v1.0-c03\", \"RET-OPE-003-v1.0-c03\"]",
+  "prompt_version": "classify_question@1.1.0; confirm_sensitive@1.0.0; generate_answer@1.1.0",
+  "model": "qwen2.5-1.5b-instruct",
+  "created_at": "2026-12-29T17:21:35+05:30"
+ },
+ {
+  "feedback_id": "fb-537cf007aa1a",
+  "request_id": "req-7da4fb27f35d",
+  "user_id": "log.hr.admin",
+  "company": "Northwind Logistics",
+  "rating": "helpful",
+  "comment": null,
+  "question": "How many days of paid annual leave do full-time employees receive?",
+  "answer": "Full-time employees receive 21 days of paid annual leave in each calendar year. [1]",
+  "chunk_ids": "[\"LOG-HR-001-v2.0-c02\", \"LOG-HR-001-v2.0-c04\", \"LOG-HR-001-v2.0-c03\", \"LOG-HR-002-v2.0-c02\", \"LOG-HR-007-v1.0-c03\"]",
+  "prompt_version": "classify_question@1.1.0; confirm_sensitive@1.0.0; generate_answer@1.1.0",
+  "model": "qwen2.5-1.5b-instruct",
+  "created_at": "2026-12-29T17:21:58+05:30"
+ }
+]

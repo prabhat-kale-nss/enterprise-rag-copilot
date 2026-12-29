@@ -1,0 +1,43 @@
+user_id,name,email,company,department,role,active
+ret.hr.employee,Aarav Sharma,aarav.sharma@northwind-retail.example,Northwind Retail,HR,Employee,True
+ret.finance.employee,Bina Reddy,bina.reddy@northwind-retail.example,Northwind Retail,Finance,Employee,True
+ret.it.employee,Chetan Chopra,chetan.chopra@northwind-retail.example,Northwind Retail,IT,Employee,True
+ret.operations.employee,Divya Iyer,divya.iyer@northwind-retail.example,Northwind Retail,Operations,Employee,True
+ret.legal.employee,Eshan Saxena,eshan.saxena@northwind-retail.example,Northwind Retail,Legal,Employee,True
+ret.hr.manager,Gauri Shetty,gauri.shetty@northwind-retail.example,Northwind Retail,HR,Manager,True
+ret.finance.manager,Harish Desai,harish.desai@northwind-retail.example,Northwind Retail,Finance,Manager,True
+ret.it.manager,Ishita Mehta,ishita.mehta@northwind-retail.example,Northwind Retail,IT,Manager,True
+ret.operations.manager,Jatin Gupta,jatin.gupta@northwind-retail.example,Northwind Retail,Operations,Manager,True
+ret.legal.manager,Komal Khanna,komal.khanna@northwind-retail.example,Northwind Retail,Legal,Manager,True
+ret.hr.admin,Lokesh Kulkarni,lokesh.kulkarni@northwind-retail.example,Northwind Retail,HR,Department Admin,True
+ret.finance.admin,Meera Thomas,meera.thomas@northwind-retail.example,Northwind Retail,Finance,Department Admin,True
+ret.it.admin,Naveen Pillai,naveen.pillai@northwind-retail.example,Northwind Retail,IT,Department Admin,True
+ret.operations.admin,Ojas Dutta,ojas.dutta@northwind-retail.example,Northwind Retail,Operations,Department Admin,True
+ret.legal.admin,Pallavi Bhatt,pallavi.bhatt@northwind-retail.example,Northwind Retail,Legal,Department Admin,True
+ret.hr.reviewer,Qadir Bose,qadir.bose@northwind-retail.example,Northwind Retail,HR,Reviewer,True
+ret.legal.reviewer,Ritu Verma,ritu.verma@northwind-retail.example,Northwind Retail,Legal,Reviewer,True
+ret.finance.reviewer,Sahil Rane,sahil.rane@northwind-retail.example,Northwind Retail,Finance,Reviewer,True
+ret.hr.auditor,Tanvi Joshi,tanvi.joshi@northwind-retail.example,Northwind Retail,HR,Auditor,True
+ret.legal.auditor,Uday Naidu,uday.naidu@northwind-retail.example,Northwind Retail,Legal,Auditor,True
+ret.finance.auditor,Varsha Iyer,varsha.iyer@northwind-retail.example,Northwind Retail,Finance,Auditor,True
+log.hr.employee,Wasim Saxena,wasim.saxena@northwind-logistics.example,Northwind Logistics,HR,Employee,True
+log.finance.employee,Yamini Shetty,yamini.shetty@northwind-logistics.example,Northwind Logistics,Finance,Employee,True
+log.it.employee,Zubin Desai,zubin.desai@northwind-logistics.example,Northwind Logistics,IT,Employee,True
+log.operations.employee,Anika Mehta,anika.mehta@northwind-logistics.example,Northwind Logistics,Operations,Employee,True
+log.legal.employee,Bhavesh Gupta,bhavesh.gupta@northwind-logistics.example,Northwind Logistics,Legal,Employee,True
+log.hr.manager,Charu Khanna,charu.khanna@northwind-logistics.example,Northwind Logistics,HR,Manager,True
+log.finance.manager,Deepak Kulkarni,deepak.kulkarni@northwind-logistics.example,Northwind Logistics,Finance,Manager,True
+log.it.manager,Ekta Thomas,ekta.thomas@northwind-logistics.example,Northwind Logistics,IT,Manager,True
+log.operations.manager,Farhan Pillai,farhan.pillai@northwind-logistics.example,Northwind Logistics,Operations,Manager,True
+log.legal.manager,Gita Dutta,gita.dutta@northwind-logistics.example,Northwind Logistics,Legal,Manager,True
+log.hr.admin,Hemant Bhatt,hemant.bhatt@northwind-logistics.example,Northwind Logistics,HR,Department Admin,True
+log.finance.admin,Indu Bose,indu.bose@northwind-logistics.example,Northwind Logistics,Finance,Department Admin,True
+log.it.admin,Jai Verma,jai.verma@northwind-logistics.example,Northwind Logistics,IT,Department Admin,True
+log.operations.admin,Kiran Rane,kiran.rane@northwind-logistics.example,Northwind Logistics,Operations,Department Admin,True
+log.legal.admin,Lata Joshi,lata.joshi@northwind-logistics.example,Northwind Logistics,Legal,Department Admin,True
+log.hr.reviewer,Mohan Naidu,mohan.naidu@northwind-logistics.example,Northwind Logistics,HR,Reviewer,True
+log.legal.reviewer,Nisha Sharma,nisha.sharma@northwind-logistics.example,Northwind Logistics,Legal,Reviewer,True
+log.finance.reviewer,Omkar Reddy,omkar.reddy@northwind-logistics.example,Northwind Logistics,Finance,Reviewer,True
+log.hr.auditor,Pooja Chopra,pooja.chopra@northwind-logistics.example,Northwind Logistics,HR,Auditor,True
+log.legal.auditor,Aarav Desai,aarav.desai@northwind-logistics.example,Northwind Logistics,Legal,Auditor,True
+log.finance.auditor,Bina Mehta,bina.mehta@northwind-logistics.example,Northwind Logistics,Finance,Auditor,True

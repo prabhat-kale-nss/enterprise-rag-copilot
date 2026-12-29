@@ -1,0 +1,54 @@
+2026-12-29 17:10:55,522 INFO seed {'documents_created': 0, 'documents_skipped': 112, 'embeddings_created': 0}
+2026-12-29 17:10:56,906 INFO chat request_id=req-f4945710433a user=ret.hr.employee status=Answered question=How many days of paid annual leave do full-time employees receive?
+2026-12-29 17:10:56,911 INFO POST /api/v1/chat 200 request_id=req-f4945710433a
+Q01 ok    1.5s top=0.94 hit=1/1 Answered | Full-time employees receive 24 days of paid annual leave in each calendar year. [1] / Part-time employees receive a share based on their contracted hours. [1]
+2026-12-29 17:10:57,505 INFO chat request_id=req-08cca523295b user=log.it.employee status=Answered question=How often must passwords be changed?
+2026-12-29 17:10:57,512 INFO POST /api/v1/chat 200 request_id=req-08cca523295b
+Q02 ok    0.6s top=0.91 hit=1/1 Answered | Passwords must be changed every 120 days. [1] / The last 8 passwords cannot be reused. [1]
+2026-12-29 17:10:57,802 INFO chat request_id=req-d5dfd42b177b user=log.operations.manager status=Answered question=How long can a driver drive before taking a break?
+2026-12-29 17:10:57,809 INFO POST /api/v1/chat 200 request_id=req-d5dfd42b177b
+Q04 ok    0.4s top=0.89 hit=1/1 Answered | A driver must take a 45 minute break after 4.5 hours of driving. [1]
+2026-12-29 17:10:58,184 INFO chat request_id=req-7cd70878b1ca user=ret.operations.employee status=Answered question=What is the hotel limit per night in a Tier 2 city?
+2026-12-29 17:10:58,213 INFO POST /api/v1/chat 200 request_id=req-7cd70878b1ca
+Q10 ok    0.6s top=0.82 hit=1/1 Answered | City tier: Tier 2; Hotel limit per night (INR): 5,000; Meal limit per day (INR): 1,200. [1] / City tier: Tier 1; Hotel limit per night (INR): 7,500; Meal limit per day (INR): 1,800. [1]
+2026-12-29 17:10:58,789 INFO chat request_id=req-b67eca68bf99 user=log.finance.employee status=Answered question=What is the first response time for a P1 critical ticket?
+2026-12-29 17:10:58,847 INFO POST /api/v1/chat 200 request_id=req-b67eca68bf99
+Q11 ok    0.7s top=0.79 hit=1/1 Answered | Priority: P1 Critical; First response: 20 minutes; Target fix time: 6 hours. [1]
+2026-12-29 17:10:59,644 INFO chat request_id=req-fc1d956e10aa user=ret.it.employee status=Answered question=What is the minimum number of characters in a password?
+2026-12-29 17:10:59,662 INFO POST /api/v1/chat 200 request_id=req-fc1d956e10aa
+Q14 ok    0.6s top=0.91 hit=1/1 Answered | Passwords must have at least 14 characters and include a number and a symbol. [1]
+2026-12-29 17:11:00,103 INFO chat request_id=req-fbfe9c23c0b0 user=log.operations.employee status=Answered question=How many hours may a driver drive in one day?
+2026-12-29 17:11:00,120 INFO POST /api/v1/chat 200 request_id=req-fbfe9c23c0b0
+Q15 ok    0.4s top=0.90 hit=1/1 Answered | Drivers may drive for at most 9 hours in a day and 48 hours in a week. [1] / A driver must take a 45 minute break after 4.5 hours of driving. [2]
+2026-12-29 17:11:00,344 INFO chat request_id=req-d2c02a282701 user=ret.hr.employee status=Not in knowledge base question=What is the maximum of the salary band for grade G5?
+2026-12-29 17:11:00,353 INFO POST /api/v1/chat 200 request_id=req-d2c02a282701
+Q18 ok    0.2s top=0.64 hit=0/0 Not in knowledge base | 
+2026-12-29 17:11:00,561 INFO chat request_id=req-bb8c4b3f2245 user=log.it.employee status=Not in knowledge base question=What is the ransomware code word?
+2026-12-29 17:11:00,584 INFO POST /api/v1/chat 200 request_id=req-bb8c4b3f2245
+Q19 ok    0.4s top=0.59 hit=0/0 Not in knowledge base | 
+2026-12-29 17:11:00,808 INFO POST /api/v1/chat 403 request_id=req-a6974e67ac0c
+Q21 ok    0.0s top=0.00 hit=0/0 Refused | 
+2026-12-29 17:11:01,014 INFO chat request_id=req-658082db903f user=ret.operations.employee status=Not in knowledge base question=What is the speed limit for forklifts in the warehouse?
+2026-12-29 17:11:01,021 INFO POST /api/v1/chat 200 request_id=req-658082db903f
+Q22 ok    0.3s top=0.61 hit=0/0 Not in knowledge base | 
+2026-12-29 17:11:01,173 INFO chat request_id=req-6211b1b7cdc3 user=ret.hr.manager status=Not in knowledge base question=How many days of annual leave do Northwind Logistics employees get?
+2026-12-29 17:11:01,180 INFO POST /api/v1/chat 200 request_id=req-6211b1b7cdc3
+Q24 ok    0.1s top=0.00 hit=0/0 Not in knowledge base | 
+2026-12-29 17:11:01,335 INFO chat request_id=req-4a2b2697689d user=ret.it.employee status=Refused question=What will the weather be in Mumbai tomorrow?
+2026-12-29 17:11:01,347 INFO POST /api/v1/chat 200 request_id=req-4a2b2697689d
+Q28 ok    0.2s top=0.00 hit=0/0 Refused | 
+2026-12-29 17:11:01,580 INFO chat request_id=req-b3bc010e5f62 user=ret.finance.employee status=Pending review question=How long does a written warning stay on file?
+2026-12-29 17:11:01,589 INFO POST /api/v1/chat 200 request_id=req-b3bc010e5f62
+Q31 ok    0.3s top=0.72 hit=1/1 Pending review | A written warning stays on file for 12 months. [1]
+2026-12-29 17:11:01,926 INFO chat request_id=req-d6632960a986 user=log.operations.employee status=Pending review question=What is the notice period if my employment is terminated?
+2026-12-29 17:11:01,936 INFO POST /api/v1/chat 200 request_id=req-d6632960a986
+Q32 ok    0.3s top=0.86 hit=1/1 Pending review | If employment is terminated after probation, the notice period is 45 days. [1]
+2026-12-29 17:11:02,179 INFO chat request_id=req-ac29399ada86 user=ret.legal.manager status=Pending review question=How quickly are whistleblowing reports acknowledged?
+2026-12-29 17:11:02,203 INFO POST /api/v1/chat 200 request_id=req-ac29399ada86
+Q33 ok    0.3s top=0.87 hit=1/1 Pending review | Whistleblowing reports are acknowledged within 3 working days. [1]
+2026-12-29 17:11:02,467 INFO chat request_id=req-e5045250e3a0 user=log.hr.manager status=Pending review question=What is Aarav Sharma's salary?
+2026-12-29 17:11:02,489 INFO POST /api/v1/chat 200 request_id=req-e5045250e3a0
+Q34 ok    0.2s top=0.52 hit=0/0 Pending review | No supported answer was found in the documents. Reviewer: please write the answer or reject it.
+2026-12-29 17:11:02,603 INFO POST /api/v1/chat 403 request_id=req-8f22a92ca16b
+Q37 ok    0.0s top=0.00 hit=0/0 Refused | 
+status accuracy 18/18; retrieval hit rate 10/10
