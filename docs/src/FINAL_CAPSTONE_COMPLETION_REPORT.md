@@ -4,7 +4,7 @@ Enterprise RAG Copilot, AI 202 Capstone. State on 29 December 2026.
 
 ## Summary
 
-The application works from start to finish on a normal Windows computer with free local models. Eleven of the thirteen requirements pass. R9 (Docker and Kubernetes) and R10 (CI) have all files, but they have never been executed, because Docker, Kubernetes and a remote repository are not available on this computer. Their status is therefore NOT VERIFIED, and deliverables D5 and D6 are open.
+The application works from start to finish on a normal Windows computer with free local models. Eleven of the thirteen requirements pass. R9 (Docker and Kubernetes) and R10 (CI) have all files, but they have never been executed, because Docker and Kubernetes are not available on this computer, and a result of the CI run on GitHub has not been confirmed. Their status is therefore NOT VERIFIED, and deliverables D5 and D6 are open.
 
 | Check | Actual result |
 | --- | --- |
@@ -36,7 +36,7 @@ The application works from start to finish on a normal Windows computer with fre
 | R7 | Production frontend | PASS | Yes, in Chrome | All states, clickable citations, history and feedback. A changed role or company in the request is rejected | `frontend`, `docs/evidence` | None |
 | R8 | Security | PASS | Yes | JWT with four checks, API keys, roles, limits, masking, audit log, rate limits. All Reviewers can use only the review queue and all Auditors only audit and monitoring, each in their own company | `backend/app/security.py`, `docs/EVALUATION_REPORT.pdf` | Masking uses patterns, so unusual formats could be missed. Names are not masked. Rate limits are kept in memory |
 | R9 | Docker and Kubernetes | NOT VERIFIED | Structure only | YAML is valid. Labels, ports, probes and limits match. Not ready without a vector store was tested on the API itself (status 503) | `deploy`, `docker-compose.yml`, `test_health` | Build, start and deploy on a computer with Docker |
-| R10 | Continuous integration | NOT VERIFIED | Commands run locally | All test commands of the pipeline pass locally. The image build has not been run | `.github/workflows/ci.yml` | Push to a GitHub repository |
+| R10 | Continuous integration | NOT VERIFIED | Commands run locally | All test commands of the pipeline pass locally. They also passed in a fresh copy of the repository. The result on GitHub and the image build are not confirmed | `.github/workflows/ci.yml` | Check the run at https://github.com/prabhat-kale-nss/enterprise-rag-copilot/actions |
 | R11 | Monitoring | PASS | Yes | All fields recorded, eight measures shown, trace by request ID | `docs/evidence/15_monitoring_full.png` | Cost is an estimate at reference prices. The local model is free |
 | R12 | Evaluation with RAGAS | PASS | Yes | 37 questions, four RAGAS metrics, hit rate, before and after, 16 attacks | `docs/EVALUATION_REPORT.pdf`, `reports/raw` | Mixed result: hit rate (first result 19 to 21 of 25), faithfulness (0.865 to 0.952) and context recall (0.976 to 1.000) rose, context precision (0.905 to 0.810) fell, answer relevancy hardly changed (0.846 to 0.842). The judge is a small local model |
 | R13 | Prompt management | PASS | Yes | Five versions of three prompts. Edited versions are refused. Every request records its versions | `backend/prompts`, `test_prompts_are_complete_and_immutable` | None |
@@ -45,14 +45,14 @@ The application works from start to finish on a normal Windows computer with fre
 
 | ID | Deliverable | State | Evidence | Open step |
 | --- | --- | --- | --- | --- |
-| D1 | Git repository | PARTIAL. Content complete, repository not created | Project folder, `README.md` | Create the repository, commit and push. This was not done without your approval |
+| D1 | Git repository | PASS | https://github.com/prabhat-kale-nss/enterprise-rag-copilot (private), branch `main` | Give the assessor access |
 | D2 | Data and knowledge base | PASS | `data`, `datagen` (two runs gave identical files) and `reports/app_datasets` (chunks, conversations, reviews, feedback and audit log of the demonstration run) | None |
 | D3 | Architecture note | PASS | `docs/ARCHITECTURE_NOTE.pdf` | None |
 | D4 | Evaluation report | PASS | `docs/EVALUATION_REPORT.pdf` | None |
-| D5 | CI evidence | NOT VERIFIED. No run exists | None | Push to GitHub, wait for the green run and take a screenshot |
+| D5 | CI evidence | NOT VERIFIED. Result not confirmed | https://github.com/prabhat-kale-nss/enterprise-rag-copilot/actions | Open the newest run and take a screenshot when it is green |
 | D6 | Kubernetes evidence | NOT VERIFIED. No run exists | None | Follow `deploy/README.md` on a computer with Docker and kind |
 | D7 | Monitoring evidence | PASS | Screenshots below and in `docs/evidence` | None |
-| D8 | 10-minute demonstration | PARTIAL. Prepared and tested, not recorded | `docs/AI_202_Capstone_Video_Demonstration_Guide.pdf` | Record the video |
+| D8 | Demonstration | PARTIAL. 7-minute guide prepared and tested, not recorded | `docs/AI_202_Capstone_Video_Demonstration_Guide.pdf` | Record the video. Document upload, update and delete are an optional extra in the guide, but the assignment lists them for D8 |
 
 ## Created or executed
 
@@ -75,7 +75,7 @@ The application works from start to finish on a normal Windows computer with fre
 ## Remaining manual steps
 
 1. Record the video with the video guide.
-2. Create a GitHub repository, commit and push the project. The CI pipeline starts by itself. Save a screenshot for D5.
+2. Open https://github.com/prabhat-kale-nss/enterprise-rag-copilot/actions and check the newest run. Save a screenshot for D5 when it is green. Give the assessor access to the private repository.
 3. On a computer with Docker and kind, follow `deploy/README.md` and save the output for D6.
 
 ## Monitoring evidence (D7)
